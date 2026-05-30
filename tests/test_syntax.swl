@@ -1,0 +1,35 @@
+// D1: Оголошення змінних та констант
+let PI_VALUE: Double = 3.14159; 
+var n_count: Int = 42; 
+var is_active: Bool = true; 
+
+// F2: Оголошення функції
+func calculate(val_a: Int, val_b: Int) -> Double { 
+    
+    // L2: Умовний оператор (if-else if-else)
+    if val_a == val_b && is_active != false { 
+        // L5: ReturnStmt
+        return PI_VALUE;
+    } else if val_a < 0 {
+        // P3: Блок інструкцій
+        var temp: Int = 0;
+        return 0.0;
+    } else {
+        return 1.0;
+    }
+}
+
+// L3, L4: Цикл For-in з Range (Перевірка синтаксису "Expression .. Expression")
+for i in 1 .. n_count { 
+    // F7: Read/Print
+    read(i);
+}
+
+// E4, E5, E6.1: Складний вираз з унарним мінусом, степенем та дужками
+var result: Double = -n_count + PI_VALUE * (4 / 2) ^ 3;
+
+// F5, F6: Виклик функції з аргументами
+var final_val: Double = calculate(val_a: n_count, val_b: 5);
+
+// F7: PrintStmt
+print(final_val);

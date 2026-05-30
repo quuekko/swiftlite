@@ -1,0 +1,34 @@
+let PI_VALUE: Double = 3.14159;   // Float: 3.14159
+var n_count: Int = 42;           // Int: 42
+var is_active: Bool = true;      // Bool: true/false
+var message: String = "Результат: 100%"; // String: Обробка кирилиці, цифр та спецсимволів
+
+/*
+Це багаторядковий коментар.
+Він може містити: // однорядкові коментарі.
+*/
+
+var a = 10;
+var b = 5;
+
+// Арифметичні оператори, включно з унарним мінусом та піднесенням до степеня
+var calculation_result = -a + b * (a / b) ^ 2; // -, +, *, /, (), ^
+
+// Функція з параметрами та стрілкою
+func calculate_sum(val_a: Int, val_b: Int) -> Double {
+    // Умовна конструкція, логічні та порівняльні оператори
+    if val_a == val_b && is_active != false { // ==, &&, !=
+        return PI_VALUE;
+    } else if val_a <= val_b || val_a >= 0 {  // <=, ||, >=
+        return 0.0;
+    }
+}
+
+// Перевірка індексації та точки (якщо ваш синтаксис дозволяє)
+// var arr:[Int] = [1,2,3]; 
+// print(arr[1].dot); // . та []
+
+
+var final_val: Double = calculate_sum(val_a: a, val_b: b);
+
+print(final_val); // Перевірка keyword 'print'

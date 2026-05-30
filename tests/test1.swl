@@ -1,0 +1,60 @@
+program
+
+func calculateArea(radius: Double) -> Double {
+    var pi: Double = 3.14159;
+    var res: Double = pi * radius * radius;
+    return res;
+}
+
+func getGreeting(userName: String) -> String {
+    print("Привіт, ");
+    return userName; 
+}
+
+func calculateFactorial(n: Int) -> Int {
+    var result: Int = 1;
+    var i: Int = 1;
+    for i in 1 .. n {
+        result = result * i;
+    }
+    return result;
+}
+
+func complexMath(a: Double, b: Double) -> Double {
+    var pwr: Double = a ^ b;     
+    var sum: Double = pwr + a;    
+    var res: Double = sum - b;    
+    return res;
+}
+
+print("Введіть ім'я:");
+var name: String = "";
+read(name);
+
+var r: Double = 4.0;
+var n: Int = 4;
+var base: Double = 2.0;
+var exp: Double = 1.0;
+
+var res3: Double = 2.0 ^ 2.0 ^ 3.0;
+var greeting: String = getGreeting(userName: name);
+var area: Double = calculateArea(radius: r);
+var fact: Int = calculateFactorial(n: n);
+var math: Double = complexMath(a: base, b: exp);
+var negativeInt: Int = -5;
+var negativeFloat: Double = -3.14;
+var combined: Double = -r + (-2.0); 
+
+print("Унарні тести:");
+print(negativeInt);
+print(negativeFloat);
+print(combined);
+
+print(greeting);
+print(area);
+print(fact);
+print(math);
+print(res3);
+
+
+end
